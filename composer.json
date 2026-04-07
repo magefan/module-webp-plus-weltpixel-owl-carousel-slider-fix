@@ -1,0 +1,24 @@
+{
+    "name": "magefan/module-webp-plus-weltpixel-owl-carousel-slider-fix",
+    "description": "",
+    "license": "OSL-3.0",
+    "authors": [
+        {
+            "name": "Magefan",
+            "email": "support@magefan.com"
+        }
+    ],
+    "require": {
+        "magefan/module-webp-plus" : ">=2.5.7"
+    },
+    "version": "2.0.1",
+    "type": "magento2-module",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Magefan\\WebPPlusWeltPixelOwlCarouselSlider\\": ""
+        }
+    }
+}
