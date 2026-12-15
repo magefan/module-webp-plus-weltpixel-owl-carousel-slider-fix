@@ -14,5 +14,5 @@
         <plugin name="weltpixel_owlcarouselslider_image_adapter" disabled="true" />
     </type>
 
-    <preference for="Magento\Framework\Image\Adapter\Gd2" type="Magefan\WebPPlus\Rewrite\Magento\Framework\Image\Adapter\Gd2"/>
+    <preference for="Magento\Framework\Image\Adapter\Gd2" type="Magefan\CoreImageConverter\Rewrite\Magento\Framework\Image\Adapter\Gd2"/>
 </config>
